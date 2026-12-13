@@ -1,0 +1,28 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+scikit-learn>=1.4
+tqdm>=4.66
+
+# Data access
+yfinance>=0.2.50
+kagglehub>=0.2.0
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+
+# Web app
+streamlit>=1.28
+dash>=2.17
+plotly>=5.22
+
+# Quality control
+pytest>=8.0
+black>=24.3
+isort>=5.13
+flake8>=7.0
+
